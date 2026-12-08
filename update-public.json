@@ -1,6 +1,6 @@
 {
   "channel": "public",
-  "notes": "1.1.1: Foreign-root support (Magisk/KernelSU/APatch now used) + systemless-root token path /dev/sovereign/token. Installs as an update over 1.1.0.",
+  "notes": "1.1.1: Sovereign root support is wired up - if your device runs Magisk, KernelSU or APatch, Sovereign now uses that root instead of only detecting it, and the app-side systemless root path is connected.",
   "page": "https://github.com/biohazard12/sovereign-releases",
   "url": "https://github.com/biohazard12/sovereign-releases/releases/download/v1.1.1/Sovereign-1.1.1-public.apk",
   "versionCode": 24,
