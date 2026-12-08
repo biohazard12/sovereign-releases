@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.0.10: Vault automatic backups, update banner, recovery phrase your way plus optional 25th word, Battery Guardian Doze sliders, Second Space fixes, solid dialogs",
+  "notes": "1.0.18: Searchable Root App Store (F-Droid + IzzyOnDroid, hash-verified against the repo index), signed modules with verified badges, revocation protection, signature-gated module installs, honest Magisk-format partial-compatibility labeling, Riddlebook, module code viewer",
   "page": "https://github.com/biohazard12/sovereign-releases",
-  "url": "https://github.com/biohazard12/sovereign-releases/releases/download/v1.0.10/Sovereign-1.0.10-public.apk",
-  "versionCode": 13,
-  "versionName": "1.0.10"
+  "url": "https://github.com/biohazard12/sovereign-releases/releases/download/v1.0.18/Sovereign-1.0.18-public.apk",
+  "versionCode": 21,
+  "versionName": "1.0.18"
 }
