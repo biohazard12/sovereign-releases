@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.1: Sovereign root support is wired up - if your device runs Magisk, KernelSU or APatch, Sovereign now uses that root instead of only detecting it, and the app-side systemless root path is connected.",
+  "notes": "1.1.2: Battery Guardian is back on the Boost tab - read Doze live and tune it (Light/Deep delays, Force Doze) through the Foxlink lane, no root needed.",
   "page": "https://github.com/biohazard12/sovereign-releases",
-  "url": "https://github.com/biohazard12/sovereign-releases/releases/download/v1.1.1/Sovereign-1.1.1-public.apk",
-  "versionCode": 24,
-  "versionName": "1.1.1"
+  "url": "https://github.com/biohazard12/sovereign-releases/releases/download/v1.1.2/Sovereign-1.1.2-public.apk",
+  "versionCode": 25,
+  "versionName": "1.1.2"
 }
