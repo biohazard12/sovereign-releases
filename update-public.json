@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.0: First public build carrying Sovereign's root engine. Installs as an update over 1.0.18.",
+  "notes": "1.1.1: Foreign-root support (Magisk/KernelSU/APatch now used) + systemless-root token path /dev/sovereign/token. Installs as an update over 1.1.0.",
   "page": "https://github.com/biohazard12/sovereign-releases",
-  "url": "https://github.com/biohazard12/sovereign-releases/releases/download/v1.1.0/Sovereign-1.1.0-public.apk",
-  "versionCode": 23,
-  "versionName": "1.1.0"
+  "url": "https://github.com/biohazard12/sovereign-releases/releases/download/v1.1.1/Sovereign-1.1.1-public.apk",
+  "versionCode": 24,
+  "versionName": "1.1.1"
 }
