@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.4: Removed the outdated beta-delay notice - root is finished, the delay is over.",
+  "notes": "1.1.5: Battery Guardian fixed: Doze status and the delay sliders work again on rooted phones.",
   "page": "https://github.com/biohazard12/sovereign-releases",
-  "url": "https://github.com/biohazard12/sovereign-releases/releases/download/v1.1.4/Sovereign-1.1.4-public.apk",
-  "versionCode": 34,
-  "versionName": "1.1.4"
+  "url": "https://github.com/biohazard12/sovereign-releases/releases/download/v1.1.5/Sovereign-1.1.5-public.apk",
+  "versionCode": 35,
+  "versionName": "1.1.5"
 }
