@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.2: Battery Guardian is back on the Boost tab - read Doze live and tune it (Light/Deep delays, Force Doze) through the Foxlink lane, no root needed.",
+  "notes": "1.1.3: Foxlink pairing fixes. Second Space removed - private-space features will build on the Vault instead.",
   "page": "https://github.com/biohazard12/sovereign-releases",
-  "url": "https://github.com/biohazard12/sovereign-releases/releases/download/v1.1.2/Sovereign-1.1.2-public.apk",
-  "versionCode": 25,
-  "versionName": "1.1.2"
+  "url": "https://github.com/biohazard12/sovereign-releases/releases/download/v1.1.3/Sovereign-1.1.3-public.apk",
+  "versionCode": 33,
+  "versionName": "1.1.3"
 }
