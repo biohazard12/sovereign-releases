@@ -1,8 +1,7 @@
 {
   "channel": "beta",
-  "notes": "Downloader test build: identical to 1.0.21-beta except the version. If you are reading this in Sovereign Beta, the update that brought you here downloaded inside the app.",
+  "notes": "1.0.19-beta: Root App Store installs no longer need Sovereign root - downloads are hash-verified as always, and installs now go through Android's system installer when Sovereign's own root is not live. Beta builds are delivered to rostered testers through the Sovereign beta gate - there is no APK download in this repo.",
   "page": "https://github.com/biohazard12/sovereign-releases",
-  "url": "https://muse.ai/files/1346588675205646/1191065910049082/s1o3nwatyyc5tdqv4d4va0p8/sovereign-1.0.22-beta.apk",
-  "versionCode": 25,
-  "versionName": "1.0.22-beta"
+  "versionCode": 22,
+  "versionName": "1.0.19-beta"
 }
