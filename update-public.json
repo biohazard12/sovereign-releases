@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.6: Battery Guardian: Deep and Light Doze now read correctly when the phone is rooted.",
+  "notes": "1.1.7: New: a beginner rooting guide in Settings. New to rooting? Start here walks you through what rooting is, the real risks, what you need, the safe step-by-step, and how to recover if something goes wrong.",
   "page": "https://github.com/biohazard12/sovereign-releases",
-  "url": "https://github.com/biohazard12/sovereign-releases/releases/download/v1.1.6/Sovereign-1.1.6-public.apk",
-  "versionCode": 36,
-  "versionName": "1.1.6"
+  "url": "https://github.com/biohazard12/sovereign-releases/releases/download/v1.1.7/Sovereign-1.1.7-public.apk",
+  "versionCode": 37,
+  "versionName": "1.1.7"
 }
