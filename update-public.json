@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.8: New: bootloop recovery. If repeated failed boots make Sovereign turn off your modules or root to get your phone booting again, you now get a notification explaining what happened and a one-tap Re-enable button on the Throne screen to turn everything back on.",
+  "notes": "1.1.9: Foxlink Terminal now talks to the root daemon directly and shows a live badge proving your commands run as root. If the daemon cannot answer, the Terminal refuses and says why instead of silently running as shell. Fixed the Foxlink tools layout so every tab and quick command fits the screen. Improved the built-in rooting guide with clearer steps, the bootloader-versus-root explanation, and new safety checks.",
   "page": "https://github.com/biohazard12/sovereign-releases",
-  "url": "https://github.com/biohazard12/sovereign-releases/releases/download/v1.1.8/Sovereign-1.1.8-public.apk",
-  "versionCode": 38,
-  "versionName": "1.1.8"
+  "url": "https://github.com/biohazard12/sovereign-releases/releases/download/v1.1.9/Sovereign-1.1.9-public.apk",
+  "versionCode": 39,
+  "versionName": "1.1.9"
 }
