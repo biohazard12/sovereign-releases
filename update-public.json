@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.7: New: a beginner rooting guide in Settings. New to rooting? Start here walks you through what rooting is, the real risks, what you need, the safe step-by-step, and how to recover if something goes wrong.",
+  "notes": "1.1.8: New: bootloop recovery. If repeated failed boots make Sovereign turn off your modules or root to get your phone booting again, you now get a notification explaining what happened and a one-tap Re-enable button on the Throne screen to turn everything back on.",
   "page": "https://github.com/biohazard12/sovereign-releases",
-  "url": "https://github.com/biohazard12/sovereign-releases/releases/download/v1.1.7/Sovereign-1.1.7-public.apk",
-  "versionCode": 37,
-  "versionName": "1.1.7"
+  "url": "https://github.com/biohazard12/sovereign-releases/releases/download/v1.1.8/Sovereign-1.1.8-public.apk",
+  "versionCode": 38,
+  "versionName": "1.1.8"
 }
