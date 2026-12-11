@@ -1,7 +1,7 @@
 {
   "channel": "beta",
-  "notes": "1.0.19-beta: Root App Store installs no longer need Sovereign root - downloads are hash-verified as always, and installs now go through Android's system installer when Sovereign's own root is not live. Beta builds are delivered to rostered testers through the Sovereign beta gate - there is no APK download in this repo.",
+  "notes": "1.1.10-beta: Working on-phone init_boot root patcher (pixel-proven CPIO + LZ4-HC level 9 + updated arm64 root init), fixed app-to-daemon root auth and grant prompts, systemless PATH su support, and removed the Honest Delay notice. Beta builds are delivered to rostered testers through the Sovereign beta gate - there is no APK download in this repo.",
   "page": "https://github.com/biohazard12/sovereign-releases",
-  "versionCode": 22,
-  "versionName": "1.0.19-beta"
+  "versionCode": 40,
+  "versionName": "1.1.10-beta"
 }
