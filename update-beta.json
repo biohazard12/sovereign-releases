@@ -1,7 +1,8 @@
 {
   "channel": "beta",
   "notes": "1.1.10-beta — On-device root is here. The in-app Boot Image Patcher can now turn your stock init_boot into a rooted one (systemless; no PC-side Magisk). Also: app→daemon root auth + grant-prompt fixes, systemless PATH su, and the beta egg hunt.\n\n⚠️ EARLY BETA — please be careful, we're still finishing this:\n• Tested so far on Pixel 7 (panther) only. Different device or build = untested; do NOT flash unless you're experienced and ready to recover.\n• Needs an unlocked bootloader (unlocking wipes data — back up first).\n• Flashing can bootloop. If it does, reflash your stock init_boot in fastboot to recover — keep a stock init_boot.img for your exact build on hand before you start.\n• ONLY flash init_boot. Never flash vbmeta with verification disabled — that can break /data.\nStill to do: wider device support and a one-tap in-app revert. Flash deliberately; don't risk a phone you can't be without.",
-  "page": "https://github.com/biohazard12/sovereign-releases",
+  "page": "https://github.com/biohazard12/sovereign-beta",
+  "url": "https://github.com/biohazard12/sovereign-beta/releases/download/v1.1.10-beta/Sovereign-1.1.10-beta.apk",
   "versionCode": 40,
   "versionName": "1.1.10-beta"
 }
